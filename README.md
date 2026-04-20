@@ -19,4 +19,4 @@ python control.py
 ```
 ### Chat 
 ### Telegram : https://t.me/pinguinpv
-### WhatsApp : https://wa me/6287823872402?text=Bang+Minta+Key
+### WhatsApp : https://wa.me/6287823872402?text=Bang+Minta+Key
