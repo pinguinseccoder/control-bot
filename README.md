@@ -5,7 +5,7 @@
 ### Ketik
 ```whoami```
 ### Dan Setelah Itu Bakal Muncul :
-```u0_a749 atau contoh  u0_axxx```
+```format : u0_axxx contoh : u0_a749```
 ### Setelah Itu Salin Id Nya Itu Dan Kirimkan Ke Owner 
 ### ⚠️ Sebelum mengirimkan id kamu ke owner install tools dan jalankan tools terlebih dahulu ⚠️
 ### Cara Install
